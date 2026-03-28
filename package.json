@@ -1,0 +1,31 @@
+{
+  "name": "vscode-language-pack-he",
+  "displayName": "Hebrew Language Pack",
+  "description": "Hebrew language support for Visual Studio Code",
+  "version": "0.0.1",
+  "publisher": "YourName",
+  "engines": {
+    "vscode": "^1.110.0"
+  },
+  "categories": [
+    "Language Packs"
+  ],
+  "contributes": {
+    "localizations": [
+      {
+        "languageId": "he",
+        "languageName": "Hebrew",
+        "localizedLanguageName": "עברית",
+        "translations": [
+          {
+            "id": "vscode",
+            "path": "./translations/main.i18n.json"
+          }
+        ]
+      }
+    ]
+  },
+  "scripts": {
+    "update": "cd ../vscode && npm run update-localization-extension he"
+  }
+}
